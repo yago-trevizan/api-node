@@ -1,0 +1,27 @@
+GET http://localhost:3333/courses
+Authorization: 
+
+###
+
+GET http://localhost:3333/courses/8ff89fa2-446e-4f74-be69-0159cef43377
+Authorization: 
+
+###
+
+POST http://localhost:3333/courses
+Authorization: 
+Content-Type: application/json
+
+{
+  "title": "Curso de Vue.js"
+}
+
+###
+
+POST http://localhost:3333/sessions
+Content-Type: application/json
+
+{
+  "email": "Pedro24@gmail.com",
+  "password": "123456"
+}
